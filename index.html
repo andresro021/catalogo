@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Belleza</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">Beauty Catalog</div>
+        <div class="cart-icon" id="cart-icon">
+            <i class="fa-solid fa-cart-shopping"></i> <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1 class="page-title">Descubre Nuestros Productos</h1>
+        <div class="product-grid" id="product-grid">
+            <!-- Los productos se insertarán aquí con JavaScript -->
+        </div>
+    </main>
+
+    <!-- Modal del Carrito -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <aside class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h2>Tu Carrito</h2>
+            <button class="close-cart" id="close-cart">×</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Los items del carrito irán aquí -->
+        </div>
+        <div class="cart-footer">
+            <button class="checkout-btn" id="checkout-btn"><i class="fa-brands fa-whatsapp"></i> Hacer Pedido por WhatsApp</button>
+        </div>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+</html>
